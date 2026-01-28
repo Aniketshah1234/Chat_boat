@@ -1,5 +1,4 @@
 # Chatbot for Customer Support
-![Chatbot_for_Customer_Support.jpg](Chatbot_for_Customer_Support.jpg)
 ◦ Built an AI-powered customer support chatbot capable of answering real-world queries using Retrieval-Augmented Generation (RAG) and LLM integration.
 <br>
 ◦ Designed and implemented an intent generation pipeline to convert 100K+ tweet-based support data into structured JSON formats.
